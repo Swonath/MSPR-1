@@ -1,0 +1,10 @@
+-- MATCH DATA - Exploration de l’historique des sollicitations avec Spark SQL.
+-- Exemples de questions possibles (deux à trois requêtes significatives suffisent).
+-- La Squad peut proposer d’autres analyses pertinentes.
+-- 1. Comment évolue le nombre de besoins distincts au fil du temps ?
+-- 2. Quels thèmes sont les plus sollicités ?
+-- 3. Quelles modalités d’intervention sont les plus demandées ?
+-- 4. Quels sont les délais de réponse moyens par segment client ?
+-- 5. Comment varie le taux de sélection des prestations candidates selon la modalité demandée ?
+-- Aucun croisement avec S1 à S4 n’est exigé. Distinguez besoins et interactions.
+-- Écrire ici vos propres requêtes ; aucune solution métier n’est fournie.
