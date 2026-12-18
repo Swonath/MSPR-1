@@ -1,0 +1,6 @@
+# Fins de ligne cohérentes entre Windows, Mac et Linux
+* text=auto
+*.sh text eol=lf
+Dockerfile text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf

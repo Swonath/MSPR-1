@@ -1,0 +1,9 @@
+# Paquets ajoutés à l'image Airflow (utilisables dans les DAGs).
+# Pas de versions figées ici : elles sont fixées par les "constraints" d'Airflow
+# pour rester compatibles avec Airflow (voir Dockerfile).
+pandas
+openpyxl
+requests
+beautifulsoup4
+psycopg2-binary
+apache-airflow-providers-postgres

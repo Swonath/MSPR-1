@@ -1,0 +1,20 @@
+# Environnement Python local (chacun crée le sien)
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Airflow
+logs/*
+!logs/.gitkeep
+airflow.cfg
+config/airflow.cfg
+
+# Variables locales
+.env
+
+# Éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
